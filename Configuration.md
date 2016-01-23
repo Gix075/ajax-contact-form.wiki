@@ -1,5 +1,3 @@
-#Configuration
-
 In order to use **Ajax Contact Form** you had to configure it. This tool needs a two steps configuration: php and javascript.
 
 ####WARNING
