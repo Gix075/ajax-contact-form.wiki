@@ -4,3 +4,15 @@
 * Unzip package and open **dist/** directory
 * Upload the **ajax-contact-form/** dir and the demo files (**ajax-contact-form.html**, **ajax-contact-form.js**, **ajax-contact-form.css**) on your server
 * Configure and use (see documentation)
+
+##CSS and Javascript inclusion
+
+You need to include the css style on your webpage.
+```html
+<link rel="stylesheet" href="ajax-contact-form/css/ajaxContactForm.min.css">
+```
+
+Then include the javascript lib.
+```html
+<script src="ajax-contact-form/js/ajaxContactForm.min.js"></script>
+```
