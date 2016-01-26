@@ -14,5 +14,7 @@ You need to include the css style on your webpage.
 
 Then include the javascript lib.
 ```html
+<script src="//code.jquery.com/jquery-1.11.3.min.js"></script>
+<script src="http://www.google.com/recaptcha/api.js" async defer></script>
 <script src="ajax-contact-form/js/ajaxContactForm.min.js"></script>
 ```
