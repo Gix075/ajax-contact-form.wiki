@@ -37,7 +37,7 @@ $secretKey = "" // place here your private Google ReCaptcha key
 Assuming that you are using our demo file **/dist/ajax-contact-form.html** to learn tool usage, open the linked js file **/dist/ajax-contact-form.js** and edit the following lines.
 
 ```javascript
-var options = {
+var opts = {
     recaptcha: {
         pubKey: "" //place here your public Google ReCaptcha key
     },
@@ -45,6 +45,14 @@ var options = {
         acceptFileTypes: /(\.|\/)(gif|jpe?g|png|pdf|zip)$/i // modify this regex for allow different file types
     }
 }
+```
+Then, as you can see on */dist/ajax-contact-form.js*, initialize tool with the following lines:
+
+
+```javascript
+$(window).on('load', function() {
+    new ajaxContactForm(opts).init();        
+});
 ```
 
 
