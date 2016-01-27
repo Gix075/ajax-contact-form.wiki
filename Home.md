@@ -18,3 +18,34 @@ Then include the javascript lib.
 <script src="http://www.google.com/recaptcha/api.js" async defer></script>
 <script src="ajax-contact-form/js/ajaxContactForm.pack.min.js"></script>
 ```
+
+Once ajax-contact-form is installed on your page, you can configure and use it.
+
+## Quick start configuration and usage
+
+Assuming that you leave file and dirs structure as you find inside the *dist/* package dir, you can use default configuration. If you use default configuration you will need to configure only few parameters that need your own univocal data, such as your email address and Google ReCaptcha public and private keys.
+
+### PHP
+Open **/dist/ajax-contact-form/php/config.php** and edit the following lines:
+
+```php
+$to = "" // place here your e-mail address
+$secretKey = "" // place here your private Google ReCaptcha key
+```
+
+### Javascript
+Assuming that you are using our demo file **/dist/ajax-contact-form.html** to learn tool usage, open the linked js file **/dist/ajax-contact-form.js** and edit the following lines.
+
+```javascript
+var options = {
+    recaptcha: {
+        pubKey: "" //place here your public Google ReCaptcha key
+    },
+    attachments: {
+        acceptFileTypes: /(\.|\/)(gif|jpe?g|png|pdf|zip)$/i // modify this regex for allow different file types
+    }
+}
+```
+
+
+
