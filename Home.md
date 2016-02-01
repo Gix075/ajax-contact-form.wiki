@@ -32,6 +32,7 @@ Open **/dist/ajax-contact-form/php/config.php** and edit the following lines:
 $to = "" // place here your e-mail address
 $secretKey = "" // place here your private Google ReCaptcha key
 ```
+*For advanced usage see all available PHP options [here](https://github.com/Gix075/ajax-contact-form/wiki/Options)*
 
 ### Javascript
 Assuming that you are using our demo file **/dist/ajax-contact-form.html** to learn tool usage, open the linked js file **/dist/ajax-contact-form.js** and edit the following lines.
@@ -46,6 +47,8 @@ var opts = {
     }
 }
 ```
+*For advanced usage see all available JS options [here](https://github.com/Gix075/ajax-contact-form/wiki/Options)*
+
 Then, as you can see on */dist/ajax-contact-form.js*, initialize tool with the following lines:
 
 
@@ -54,6 +57,5 @@ $(window).on('load', function() {
     new ajaxContactForm(opts).init();        
 });
 ```
-
 
 
