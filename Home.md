@@ -9,7 +9,7 @@
 
 You need to include the css style on your webpage.
 ```html
-<link rel="stylesheet" href="ajax-contact-form/css/ajaxContactForm.pack.css">
+<link rel="stylesheet" href="ajax-contact-form/css/ajaxContactForm.min.css">
 ```
 
 Then include the javascript lib.
