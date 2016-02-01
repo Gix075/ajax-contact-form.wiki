@@ -9,7 +9,7 @@ The following table contains all javascript options
 | **ws**  | [STRING]<br>**default:** `"ajax-contact-form/php/ajaxContactForm.php"`<br>*Mail PHP webservice path (relative to the form page)* |
 | **showMsg**  | [BOOL]<br>**default:** `true`<br>*Shows mail success/fail message* |
 | **recaptcha**  | [OBJECT]<br>*Main GoogleReCaptcha option object. This object contains several options about GoogleReCaptcha usage* |
-| **recaptcha: {pubKey}**  | [STRING]<br>**default:** `""`<br>*Your website GoogleReCaptcha public key* |
+| **recaptcha: {pubKey}**  | [STRING]<br>**default:** `""`<br>*Your website GoogleReCaptcha public key<br>Without this value contact form will not work!* |
 | **recaptcha: {element}**  | [STRING]<br>**default:** `"ajaxContactForm_recaptcha"`<br>*GoogleReCaptcha wrapper DOM id (without #)* |
 | **recaptcha: {theme}**  | [STRING]<br>**default:** `"light"`<br>*GoogleReCaptcha theme* |
 | **recaptcha: {ws}**  | [STRING]<br>**default:** `"ajax-contact-form/php/ajaxContactForm_recaptcha.php"`<br>*GoogleReCaptcha validation PHP webservice path* |
@@ -21,3 +21,30 @@ The following table contains all javascript options
 | **attachments: {maxTotalSize}**  | [INT]<br>**default:** `20971520`<br>*Total size limit. Default is 20MB. -1 remove all limits* |
 | **attachments: {maxFiles}**  | [INT]<br>**default:** `15`<br>*Max number of files. -1 remove all limits* |
 | **attachments: {cleanAfterMinutes}**  | [INT]<br>**default:** `20`<br>*Minuts after file uploaded will be expired and removed from server* |
+
+
+## PHP Options
+
+The following table contains all php options contained on php/config.php<br>
+PHP options are divede in different groups:
+* Mail configuration
+* Mail Message configuration
+* Mail Message CSS Style configuration
+* Google ReCaptcha
+
+| Option | Description |
+| ------------- | ------------- |
+| **$to**  | [STRING]<br>**default:** `""`<br>*The email address where the message will be sent*  |
+| **$subject**  | [STRING]<br>**default:** `"Mail from your site: "`<br>*This is the mail subject prefix*  |
+| **$messageTitle**  | [STRING]<br>**default:** `"New Message"`<br>*This is the message title that will be showed inside the mail message*  |
+| **$messageSubTitle**  | [STRING]<br>**default:** `"This is a message from your site"`<br>*This is the message subtitle that will be showed inside the mail message*  |
+| **$messageImage**  | [STRING]<br>**default:** `""`<br>*This is the image (your logo?) that will be showed inside the mail message (must be a valid URL)*  |
+| **$text_font_family**  | [STRING]<br>**default:** `"Helvetica,Arial,sans-serif"`<br>*Mail message CSS Style*  |
+| **$text_size**  | [STRING]<br>**default:** `"18px"`<br>*Mail message CSS Style*  |
+| **$text_color**  | [STRING]<br>**default:** `"#555"`<br>*Mail message CSS Style*  |
+| **$title_size**  | [STRING]<br>**default:** `"24px"`<br>*Mail message CSS Style*  |
+| **$title_color**  | [STRING]<br>**default:** `"#555"`<br>*Mail message CSS Style*  |
+| **$subtitle_size**  | [STRING]<br>**default:** `"20px"`<br>*Mail message CSS Style*  |
+| **$subtitle_color**  | [STRING]<br>**default:** `"#555"`<br>*Mail message CSS Style*  |
+| **$secretKey**  | [STRING]<br>**default:** `"yourlongsecretkeyhere"`<br>*Your Google ReCaptcha secret key<br>Without this value contact form will not work*  |
+| **$googleServer**  | [STRING]<br>**default:** `"https://www.google.com/recaptcha/api/siteverify"`<br>*Google ReCaptcha validation webservice url*  |
