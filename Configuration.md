@@ -11,22 +11,27 @@ All of options are required, but you can use the default value except for:
 ```php
 /* Mail Configuration */
 /* ******************************* */
-
 $subject = "Mail from your site: "; // This is the prefix of the message subject
 $to = ""; // Your email inbox
-
-
+$from_email = ""; // Your sender email address
+$from_name = ""; // Your sender name
+/* 
+    -------------------------------------------------------------------------------------------
+    Note:
+        "$from_email" and "$from_name" are optional, but
+        without this parameters your message can be handled 
+        as spam from your client.
+        Use the real email address that will used to send the message from your server!
+        Remember that the email message will have the user email address as reply address.
+    -------------------------------------------------------------------------------------------    
+*/
 /* Message Configuration */
 /* ******************************* */
-
 $messageTitle ="New Message"; // A title for the message (will be displayed inside the message)
 $messageSubTitle = "This is a message from your site"; // A subtitle for the message (will be displayed inside the message)
 $messageImage = ""; //Write here a valid url (eg: http://yoursite.com/images/mail-logo.jpg) to show an image inside the message. If you don't want any image just leave this option empty;
-
-
 /* Message CSS Style */
 /* ******************************* */
-
 $text_font_family = "Helvetica,Arial,sans-serif"; // common font family
 $text_size = "18px"; // common text font size 
 $text_color = "#555"; // common text color 
@@ -34,12 +39,20 @@ $title_size = "24px"; // title font size
 $title_color = "#555"; // title color
 $subtitle_size = "20px"; // subtitle font size 
 $subtitle_color = "#555"; // subtitle color
-
-
 /* Google ReCaptcha */
 /* ******************************* */
-$secretKey = "yourlongsecretkeyhere"; // This is your GoogleRecaptcha secret key
-$googleServer = "https://www.google.com/recaptcha/api/siteverify"; // Do not edit this value
+$secretKey = "yourlongsecretkeyhere";
+$googleServer = "https://www.google.com/recaptcha/api/siteverify";
+/* SMTP Configuration (Optional) */
+/* ******************************* */
+// The followinf options will be used to send mail message via SMTP
+// To use this feature you need a valid SMTP server url with valid username and passwords
+$smtp = false; // enable/disable smtp support
+$smtp_auth = true; // enable/disable smtp authentication
+$smtp_host = ""; // your smtp server url (example: mail.yourdomain.com)
+$smtp_port = 25; // Your smtp port
+$smtp_username = ""; // smtp username
+$smtp_password = ""; // smtp password
 
 ```
 
@@ -51,17 +64,42 @@ This is the second configuration step.<br>
 Javascript configuration is very easy to do and you can do this step simply creating and object with the configuration parameters as shown below:
 
 ``` javascript
+// AjaxContactForm Parameters
+// ================================
 var opts = {
-    form: "#ajaxContactForm", // contact form id
-    formBtn: "#ajaxContactFormBtn", // contact form submit button id
-    ws: 'ajax-contact-form/php/ajaxContactForm.php', // php webservice path (relative to the form page)
-    showMsg: true, // show success/fail message after message sending
+    form: "#ajaxContactForm",
+    formBtn: "#ajaxContactFormBtn",
+    ws: 'ajax-contact-form/php/ajaxContactForm.php',
+    showMsg: true,
     recaptcha: {
-        pubKey: "6LeIdAUTAAAAAMVzPPCeASmJCbOBa2_3wI7J5azz", // Google ReCaptcha public key THIS IS MANDATORY - TOOL WILL NOT WORK WITHOUT THIS PARAMETER !!!!
-        element: "ajaxContactForm_recaptcha", // Google ReCaptcha wrapper id
-        theme: "dark", // Google ReCaptcha theme
-        size: "compact",
-        ws: 'ajax-contact-form/php/ajaxContactForm_recaptcha.php' // php webservice path (relative to the form page)
-    }
+        pubKey: "YouRGooGLEreCapTcHAapIKeyPublicKey",
+        element: "ajaxContactForm_recaptcha",
+        theme: "light",
+        ws: 'ajax-contact-form/php/ajaxContactForm_recaptcha.php'
+    },
+    attachments: {
+        allowed: true,
+        ws: 'ajax-contact-form/php/attachments/ajaxContactForm_attachments.php',
+        acceptFileTypes: /(\.|\/)(gif|jpe?g|png|pdf|zip)$/i,
+        maxFileSize: 20971520,
+        maxTotalSize: 20971520,
+        maxFiles: 10,
+        cleanAfterMinutes: 20
+    },
+    messages: {
+        attachments: {
+            clean: 'TIMEOUT - Your file was removed, please upload it again!',
+            fileRemoved: 'File removed!',
+            errors: {
+                uploadFailed: 'Upload failed!',
+                maxNumberOfFiles: 'Sorry, maximum number of files exceeded',
+                maxFileSize: 'Sorry, file too large!',
+                maxTotalSize: 'Sorry the attachment size amount exceeds the maximum quota!',
+                timeout: 'TIMEOUT - Your file was removed, please upload it again!',
+                fileType: 'File type not allowed!'
+            }
+        }
+    },
+    debug: true
 };
 ```
