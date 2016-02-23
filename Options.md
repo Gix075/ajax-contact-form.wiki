@@ -31,10 +31,13 @@ PHP options are divede in different groups:
 * Mail Message configuration
 * Mail Message CSS Style configuration
 * Google ReCaptcha
+* SMTP 
 
 | Option | Description |
 | ------------- | ------------- |
 | **$to**  | [STRING]<br>**default:** `""`<br>*The email address where the message will be sent*  |
+| **$from_email**  | [STRING]<br>**default:** `""`<br>*The email address that will be used as sender address.*  |
+| **$from_name**  | [STRING]<br>**default:** `""`<br>*The name that will be used as sender name.*  |
 | **$subject**  | [STRING]<br>**default:** `"Mail from your site: "`<br>*This is the mail subject prefix*  |
 | **$messageTitle**  | [STRING]<br>**default:** `"New Message"`<br>*This is the message title that will be showed inside the mail message*  |
 | **$messageSubTitle**  | [STRING]<br>**default:** `"This is a message from your site"`<br>*This is the message subtitle that will be showed inside the mail message*  |
@@ -48,3 +51,9 @@ PHP options are divede in different groups:
 | **$subtitle_color**  | [STRING]<br>**default:** `"#555"`<br>*Mail message CSS Style*  |
 | **$secretKey**  | [STRING]<br>**default:** `"yourlongsecretkeyhere"`<br>*Your Google ReCaptcha secret key<br>Without this value contact form will not work*  |
 | **$googleServer**  | [STRING]<br>**default:** `"https://www.google.com/recaptcha/api/siteverify"`<br>*Google ReCaptcha validation webservice url*  |
+| **$smtp**  | [STRING]<br>**default:** `false`<br>*Enable/Disable SMTP support*  |
+| **$smtp_auth**  | [STRING]<br>**default:** `true`<br>*Enable/Disable SMTP authentication*  |
+| **$smtp_host**  | [STRING]<br>**default:** `""`<br>*Your SMTP server url (example: mail.yourdomain.com)*  |
+| **$smtp_port**  | [STRING]<br>**default:** `25`<br>*Your SMTP server port*  |
+| **$smtp_username**  | [STRING]<br>**default:** `""`<br>*SMTP username*  |
+| **$smtp_password**  | [STRING]<br>**default:** `""`<br>*SMTP password*  |
