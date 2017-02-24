@@ -73,6 +73,8 @@ var opts = {
     formBtn: "#ajaxContactFormBtn",
     ws: 'ajax-contact-form/php/ajaxContactForm.php',
     showMsg: true,
+    onSuccess: null,
+    onError: null,
     recaptcha: {
         pubKey: "YouRGooGLEreCapTcHAapIKeyPublicKey",
         element: "ajaxContactForm_recaptcha",
