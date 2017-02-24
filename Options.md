@@ -8,8 +8,8 @@ The following table contains all javascript options
 | **formBtn**  | [STRING]<br>**default:** `"#ajaxContactFormBtn"`<br>*Contact Form Sumbit DOM id* |
 | **ws**  | [STRING]<br>**default:** `"ajax-contact-form/php/ajaxContactForm.php"`<br>*Mail PHP webservice path (relative to the form page)* |
 | **showMsg**  | [BOOL]<br>**default:** `true`<br>*Shows mail success/fail message* |
-| **onSuccess**  | [FUNCTION]<br>**default:** `null`<br>*Callback function launched on email message success * |
-| **onError**  | [FUNCTION]<br>**default:** `null`<br>*Callback function launched on email message error * |
+| **onSuccess**  | [FUNCTION]<br>**default:** `null`<br>*Callback function launched on email message success* |
+| **onError**  | [FUNCTION]<br>**default:** `null`<br>*Callback function launched on email message error* |
 | **recaptcha**  | [OBJECT]<br>*Main GoogleReCaptcha option object. This object contains several options about GoogleReCaptcha usage* |
 | **recaptcha: {pubKey}**  | [STRING]<br>**default:** `""`<br>*Your website GoogleReCaptcha public key<br>Without this value contact form will not work!* |
 | **recaptcha: {element}**  | [STRING]<br>**default:** `"ajaxContactForm_recaptcha"`<br>*GoogleReCaptcha wrapper DOM id (without #)* |
@@ -38,6 +38,8 @@ PHP options are divede in different groups:
 | Option | Description |
 | ------------- | ------------- |
 | **$to**  | [STRING]<br>**default:** `""`<br>*The email address where the message will be sent*  |
+| **$cc**  | [STRING]<br>**default:** `""`<br>*Additional email addresses (comma separated) CC*  |
+| **$bcc**  | [STRING]<br>**default:** `""`<br>*Additional email addresses (comma separated) BCC*  |
 | **$from_email**  | [STRING]<br>**default:** `""`<br>*The email address that will be used as sender address.*  |
 | **$from_name**  | [STRING]<br>**default:** `""`<br>*The name that will be used as sender name.*  |
 | **$subject**  | [STRING]<br>**default:** `"Mail from your site: "`<br>*This is the mail subject prefix*  |
