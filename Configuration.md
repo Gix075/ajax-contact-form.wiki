@@ -1,9 +1,9 @@
 In order to use **Ajax Contact Form** you had to configure it. This tool needs a two steps configuration: php and javascript.
 
-####WARNING
+#### WARNING
 Both of steps require **Google Recaptcha** public and private keys that you can obtain at [https://www.google.com/recaptcha/intro/index.html](https://www.google.com/recaptcha/intro/index.html)
 
-##PHP Configuration
+## PHP Configuration
 This is the first configuration step . Open and edit the config file **ajax-contact-form/php/config.php**<br>
 All of options are required, but you can use the default value except for:
 **$to = "";** and **$secretKey = "yourlongsecretkeyhere";** that require your own unique values such as your *email address* and your *Google ReCaptcha secret key*.
