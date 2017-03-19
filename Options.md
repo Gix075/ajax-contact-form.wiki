@@ -11,6 +11,7 @@ The following table contains all javascript options
 | **onSuccess**  | [FUNCTION]<br>**default:** `null`<br>*Callback function launched on email message success* |
 | **onError**  | [FUNCTION]<br>**default:** `null`<br>*Callback function launched on email message error* |
 | **recaptcha**  | [OBJECT]<br>*Main GoogleReCaptcha option object. This object contains several options about GoogleReCaptcha usage* |
+| **recaptcha: {disabled}**  | [BOOL]<br>**default:** `false`<br>*Set it on `true` if you want disable Google ReCaptcha Protection. Remember that without recaptcha your form will be more insicure!<br>(This option is available only at version 1.9.0 or superior)* |
 | **recaptcha: {pubKey}**  | [STRING]<br>**default:** `""`<br>*Your website GoogleReCaptcha public key<br>Without this value contact form will not work!* |
 | **recaptcha: {element}**  | [STRING]<br>**default:** `"ajaxContactForm_recaptcha"`<br>*GoogleReCaptcha wrapper DOM id (without #)* |
 | **recaptcha: {theme}**  | [STRING]<br>**default:** `"light"`<br>*GoogleReCaptcha theme* |
