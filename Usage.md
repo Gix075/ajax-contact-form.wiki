@@ -1,6 +1,6 @@
 Follow this steps in order to use **Ajax Contact Form**
 
-##HTML Markup
+## HTML Markup
 Place the form markup in your webpage where you want to show the contact form.<br>
 You can find anx example of code in **dist/ajax-contact-form/markup/ajax-contact-form_markup.html** 
 
@@ -13,11 +13,11 @@ At now the fields included on markup are:
 * Message
 * Attachments
 
-###Frontend Validation
+### Frontend Validation
 *Ajax Contact Form* provides an already active frontend validation (if you use default markup).
 On default markup all fields are required. If you want make some fields not required, just remove the class "validate" from the input tag, but remember that "name", "message" and "email" fields are required by the php script.
 
-###Attachments
+### Attachments
 *Ajax Contact Form* provides a file upload field used for mail attachments. This field includes a dragable area, a progress bar, a list of loaded file and some messagges such as the max number of file allowed, max size and so on.<br>
 For this reason is very important that you use the provided markup.
 
