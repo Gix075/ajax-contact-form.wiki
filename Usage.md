@@ -1,4 +1,3 @@
-Follow this steps in order to use **Ajax Contact Form**
 
 ## HTML Markup
 Place the form markup in your webpage where you want to show the contact form.<br>
